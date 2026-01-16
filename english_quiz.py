@@ -8,7 +8,7 @@ st.set_page_config(page_title="Dina's Pro English", page_icon="🎓")
 # --- СЛОВАРЬ (Ключи - это правильные ответы) ---
 # Я оставил '/' как разделитель для программы, чтобы она знала, где два слова.
 vocab_data = {
-    "closed": "закрытый / (открытый)",
+    "closed": "закрытый",
     "cold / cool": "холодный / прохладный",
     "comfortable / convenient": "удобный, уютный",
     "dangerous": "опасный",
@@ -171,4 +171,5 @@ def main():
 
 
 if __name__ == "__main__":
+
     main()
